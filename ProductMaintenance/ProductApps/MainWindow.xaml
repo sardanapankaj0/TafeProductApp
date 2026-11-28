@@ -115,6 +115,23 @@
             VerticalAlignment="Top"
             Text=""
             TextWrapping="Wrap" />
+        <Label
+            Width="190"
+            Height="30"
+            Margin="46,265,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Content="Total Charge after wrap ($5)" />
+
+        <TextBlock
+            Name="totalWrapTextBox"
+            Width="80"
+            Height="23"
+            Margin="240,270,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Text=""
+            TextWrapping="Wrap" />
 
     </Grid>
 </Window>
