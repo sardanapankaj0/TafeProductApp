@@ -4,7 +4,7 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     Title="MainWindow"
     Width="525"
-    Height="350">
+    Height="400">
     <Grid>
         <Label
             Width="61"
@@ -133,5 +133,23 @@
             Text=""
             TextWrapping="Wrap" />
 
+
+        <Label
+            Width="190"
+            Height="30"
+            Margin="46,310,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Content="Total Charge After GST (@10%)" />
+
+        <TextBlock
+            Name="totalGSTTextBox"
+            Width="80"
+            Height="23"
+            Margin="240,315,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Text=""
+            TextWrapping="Wrap" />
     </Grid>
 </Window>
